@@ -1,0 +1,13 @@
+Q,Answer,How (query)
+1,"316,981",status == DELIVERED after removing test orders and duplicate order_ids
+10,"3,685",drop_duplicates on order_id after IST and city fixes
+11,"102,224",raw created_at ends with 'Z'
+2,"Bengaluru 32,123,772 > Mumbai 29,164,027 > Gurugram 17,017,373 > Hyderabad 16,815,853",since launch: sum(gmv) - sum(refund_amount) by city
+3,16.89%,night orders / all delivered orders since launch
+4,"Night 475.08, Day 575.30",mean(gmv) by period since launch
+5,"Night 80.31%, Day 66.58%","delivered_minutes <= promised_minutes, by period since launch"
+6,"Night -21.52, Day 97.17",22% x (gmv - discount) + delivery_fee - rider cost by hour - 7 packaging - night store cost / night orders
+7,Hyderabad (-52.14 per night order),"night margin before store cost minus city night store cost, divided by city night orders"
+8,85.72%,"customers with 2+ night orders / customers with 1+ night orders, delivered, since launch"
+9,"Night 2.72%, Day 1.81%","sum(refund_amount) / sum(gmv), refunds attached to the ORIGINAL order's period, since launch"
+12,"Free delivery 0.7467, Control 0.6501 night orders per assigned user, lift 14.85%","night delivered orders since launch / all assigned users, by experiment_group"

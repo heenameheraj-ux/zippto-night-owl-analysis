@@ -1,0 +1,17 @@
+store_id,actual_orders_per_store_night,city,break_even,above_break_even
+SBEN00,44.9,Bengaluru,46.6,False
+SBEN01,46.2,Bengaluru,46.6,False
+SBEN02,44.5,Bengaluru,46.6,False
+SBEN03,44.1,Bengaluru,46.6,False
+SGUR00,22.7,Gurugram,48.2,False
+SGUR01,23.9,Gurugram,48.2,False
+SGUR02,23.4,Gurugram,48.2,False
+SGUR03,23.6,Gurugram,48.2,False
+SHYD00,22.5,Hyderabad,46.3,False
+SHYD01,22.6,Hyderabad,46.3,False
+SHYD02,22.1,Hyderabad,46.3,False
+SHYD03,23.2,Hyderabad,46.3,False
+SMUM00,38.7,Mumbai,47.9,False
+SMUM01,40.1,Mumbai,47.9,False
+SMUM02,41.3,Mumbai,47.9,False
+SMUM03,40.1,Mumbai,47.9,False

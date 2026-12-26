@@ -1,0 +1,5 @@
+step,rows_before,rows_after,rows_affected,note
+Remove test orders,340249,339332,917,is_test = True
+Remove duplicate order rows,339332,335647,3685,"same order_id, identical after IST + city fix"
+Keep DELIVERED orders for analysis,335647,316981,18666,refund amounts attached to the original order
+Keep DELIVERED orders for analysis,335647,316981,18666,refund amounts attached to the original order

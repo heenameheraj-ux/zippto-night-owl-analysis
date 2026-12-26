@@ -1,0 +1,17 @@
+week_no,experiment_group,night_orders,assigned_users,night_orders_per_user
+1,control,1659,20902,0.0794
+1,free_delivery,2287,21098,0.1084
+2,control,1649,20902,0.0789
+2,free_delivery,2117,21098,0.1003
+3,control,1779,20902,0.0851
+3,free_delivery,2012,21098,0.0954
+4,control,1652,20902,0.079
+4,free_delivery,1908,21098,0.0904
+5,control,1675,20902,0.0801
+5,free_delivery,1863,21098,0.0883
+6,control,1703,20902,0.0815
+6,free_delivery,1934,21098,0.0917
+7,control,1711,20902,0.0819
+7,free_delivery,1856,21098,0.088
+8,control,1761,20902,0.0843
+8,free_delivery,1777,21098,0.0842
