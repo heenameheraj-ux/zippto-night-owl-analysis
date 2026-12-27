@@ -5,7 +5,7 @@ India AI Open, Round 2, Data Analyst (Build)
 India AI Open, Round 2, Data Analyst (Build). By Heena Meheraj.
 
 ## Links
-- Report with CFO memo:https://drive.google.com/file/d/1qfswnA7s6bVuQjr3dlgdhTrj1FOxbtx5/view?usp=sharing
+- Report with CFO memo:https://drive.google.com/file/d/1ZS7fjRhixRYYHRNUzhnYfBKSfY1SVMP3/view?usp=sharing
 - Live dashboard: https://zippto-night-owl-507.streamlit.app
 - Notebook: 01_cleaning.ipynb
 
