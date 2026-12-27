@@ -11,3 +11,5 @@ Q,Answer,How (query)
 8,85.72%,"customers with 2+ night orders / customers with 1+ night orders, delivered, since launch"
 9,"Night 2.72%, Day 1.81%","sum(refund_amount) / sum(gmv), refunds attached to the ORIGINAL order's period, since launch"
 12,"Free delivery 0.7467, Control 0.6501 night orders per assigned user, lift 14.85%","night delivered orders since launch / all assigned users, by experiment_group"
+13,BONUS 1: Night users' day orders changed by -0.053 per user vs other users (95% CI -0.114 to +0.008); their total orders rose from 3.45 to 6.71,"per-customer day orders 8 weeks before vs after launch, night users vs other users (difference-in-differences)"
+14,"BONUS 2: Next 4 weeks of night orders, all cities: 3570, 3570, 3570, 3570 (method: average)","weekly night orders per city, simple method chosen by backtest on weeks 5-8"

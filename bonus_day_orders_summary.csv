@@ -1,0 +1,3 @@
+night_user (1+ night order since launch),day_before,day_after,day_change,did_day_orders_per_user,did_ci_low,did_ci_high
+False,3.399,3.437,0.038,-0.053,-0.114,0.008
+True,3.454,3.439,-0.015,-0.053,-0.114,0.008
